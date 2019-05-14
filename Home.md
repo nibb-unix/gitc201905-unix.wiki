@@ -20,27 +20,27 @@
 
 カラー版PDF
 #### 5/16分
-* [ゲノムインフォマティクス・トレーニングコース概要]()
-* [UNIX基本コマンド]()
-* [エディタとスクリプト]()
-* [R入門]()
+* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/0_demo.pdf)
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/1_UNIX.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/2_EmacsEditor.pdf)
+* [R入門](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/3_R.pdf)
 
 #### 5/17分
-* [NGS基本データフォーマット]()
-* [クオリティコントロールとNGS基本ツール]()
-* [UNIXによるテキストファイル処理]()
-* [生物情報解析システムの紹介]()
+* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/4_NGSformat.pdf)
+* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/5_qual_tool.pdf)
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/6_text_command.pdf)
+* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/7_bias_sshscp.pdf)
 
 #### 講義資料補足
-* [qsub　実行例]()
+* [qsub　実行例]
 
 #### 演習および回答
-* [復習問題]()
-* [回答]()
+* [復習問題]
+* [回答]
 
 #### サンプルデータ
 
-* [サンプルデータ]()
+* [サンプルデータ]
 
 ## UNIX 環境の構築に関する資料
 
