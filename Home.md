@@ -35,8 +35,8 @@
 * [qsub　実行例]
 
 #### 演習および回答
-* [復習問題]
-* [回答]
+* [復習問題](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/practice.pdf)
+* [回答](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/practice_answer.pdf)
 
 #### サンプルデータ
 
