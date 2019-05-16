@@ -38,7 +38,7 @@ $ tar jxvf samtools-1.9.tar.bz2
 
 $ cd samtools-1.9
 
-## R
+## R入門
 
 P.78 Rによるデータ解析 plotによる散布図の作成
 
