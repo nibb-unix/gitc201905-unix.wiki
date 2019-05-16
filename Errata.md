@@ -38,4 +38,11 @@ $ tar jxvf samtools-1.9.tar.bz2
 
 $ cd samtools-1.9
 
+## R
+
+P.78 Rによるデータ解析 plotによる散布図の作成
+
+誤) tissue(cancer/normal)によって色づけする
+
+正) tissue(tumor/nomal)によって色付けする
 
