@@ -21,10 +21,17 @@ p.38 実習27 メタキャラクタ 手順 2
 正) $ cp ../ecoli_protein.fastq .
 
 p.43 実習30 SAMtoolsのインストール：コマンド実行部分
+
 正） 
+
 $ cd ~/data/1_unix
+
 $ mv ~/Downloads/samtools-1.9.tar.bz2 unixtest または cp ~/Downloads/samtools-1.9.tar.bz2 unixtest
+
 $ cd unixtest
+
 $ tar jxvf samtools-1.9.tar.bz2
+
 $ cd samtools-1.9
+
 
