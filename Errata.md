@@ -14,12 +14,15 @@ P.29 リダイレクションの例・入力
 
 正) 結果をfasta_list というファイルに保存
 
+---
 
 p.38 実習27 メタキャラクタ 手順 2 
 
 誤) $ cp ../ecoli.protein.fastq .
 
 正) $ cp ../ecoli_protein.fastq .
+
+---
 
 p.43 実習30 SAMtoolsのインストール：コマンド実行部分
 
