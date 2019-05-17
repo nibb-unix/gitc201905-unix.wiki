@@ -32,7 +32,7 @@
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/7_bias_sshscp.pdf)
 
 #### 講義資料補足
-* [qsub　実行例]
+* [[qsub　実行例|qsub]]
 
 #### 演習および回答
 * [復習問題](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/practice.pdf)
