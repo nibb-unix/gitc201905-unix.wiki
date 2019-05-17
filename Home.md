@@ -67,6 +67,9 @@ R
     - マッピング結果を領域ごとにカウント
 - [Seqkit](https://github.com/shenwei356/seqkit)
     - 高速 FASTA/FASTQ 操作ツール
+- [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+    - シーケンスのクオリティチェックツール
+
 ## 参考図書
 
 自習による発展学習の参考に。
